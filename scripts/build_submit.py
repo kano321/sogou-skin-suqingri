@@ -58,7 +58,6 @@ vx, vy = 228, 168
 canvas.paste(skin2, (vx, vy), skin2)
 d.text((vx + 10, vy + 10), 'd', font=f_py, fill=(74, 110, 150))
 d.text((vx + 10, vy + 32), '1.的  2.得  3.地', font=f_cn, fill=(27, 42, 58))
-d.text((228, 154), '竖排模式', font=f_sub, fill=(74, 110, 150))
 
 d.text((22, 324), '支持横排单行 / 横排双行 / 竖排 / 竖排扩展四种输入模式', font=f_sub, fill=(74, 110, 150))
 preview = os.path.join(BASE, '商城效果图.jpg')
