@@ -49,10 +49,10 @@ C_LIGHT = light_blue
 C_CLOUD = cloud
 C_DARK = dark
 # 深色文字配色：适配纯白横排与浅蓝白竖排（搜狗文字颜色为全局配置）
-C_PY = np.array([74, 110, 150], dtype=float)       # #4A6E96 蓝灰拼音
+C_PY = np.array([62, 95, 130], dtype=float)         # #3E5F82 加深蓝灰拼音
 C_FIRST = np.array([0, 93, 184], dtype=float)      # #005DB8 主题蓝首候选
 C_WHITE = np.array([27, 42, 58], dtype=float)      # #1B2A3A 深墨蓝候选词
-C_HINT = np.array([107, 142, 174], dtype=float)    # #6B8EAE 提示
+C_HINT = np.array([90, 126, 158], dtype=float)     # #5A7E9E 加深提示
 C_SEP = np.array([197, 216, 234], dtype=float)     # #C5D8EA 分隔线
 
 with open(os.path.join(OUT, 'palette.txt'), 'w', encoding='utf-8') as f:
@@ -135,9 +135,9 @@ for y in range(BAR_H):
     bd.line([(0, y), (BAR_W, y)], fill=tuple(int(x) for x in c) + (250,))
 bd.line([(2, 1), (BAR_W - 3, 1)], fill=(255, 255, 255, 255))
 bd.rectangle([0, 0, BAR_W - 1, BAR_H - 1], outline=tuple(int(x) for x in C_DEEP) + (255,))
-# 左侧放抠出的 logo
+# 左侧放抠出的完整 logo（保留「素晴」下方黑底与白色副标题「～不連続存在～」）
 logo_h = 33
-logo_w = int(logo_cut.width * logo_h / logo_cut.height)
+logo_w = int(round(logo_cut.width * logo_h / logo_cut.height))
 logo_small = logo_cut.resize((logo_w, logo_h), Image.Resampling.LANCZOS)
 bar.alpha_composite(logo_small, (4, (BAR_H - logo_h) // 2))
 bar.save(os.path.join(OUT, 'bar.png'))

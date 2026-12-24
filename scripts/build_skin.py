@@ -26,7 +26,7 @@ skin_time=2026-12-24
 skin_info=素晴らしき日々 ～不連続存在～ / 美好的一天
 
 [Display]
-font_size=15
+font_size=16
 font_ch=微软雅黑
 font_en=Arial
 pinyin_color={pinyin_color}
@@ -35,7 +35,7 @@ zhongwen_color={zhongwen_color}
 comphint_color={comphint_color}
 use_gdip=1
 aero=1
-glow=1
+glow=0
 
 [Scheme_H1]
 pic=skin1.png

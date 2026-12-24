@@ -4,8 +4,8 @@
 亮天蓝   sky_light      #89B4D6
 云白     cloud_white    #EFFDFC
 裙影黑   dress_dark     #0C1C34
-拼音串   pinyin_color   #4A6E96  (0x966e4a)
+拼音串   pinyin_color   #3E5F82  (0x825f3e)
 首候选   first_color    #005DB8  (0xb85d00)
 候选词   zhongwen_color #1B2A3A  (0x3a2a1b)
-提示     comphint_color #6B8EAE  (0xae8e6b)
+提示     comphint_color #5A7E9E  (0x9e7e5a)
 分隔线   separator      #C5D8EA  (0xead8c5)
