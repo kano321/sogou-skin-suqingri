@@ -1,0 +1,11 @@
+素晴日 ～不連続存在～ 皮肤配色（从 main_visual.png 自动取色）
+深空蓝   sky_deep       #145291
+晴空蓝   sky_mid        #578BBD
+亮天蓝   sky_light      #89B4D6
+云白     cloud_white    #EFFDFC
+裙影黑   dress_dark     #0C1C34
+拼音串   pinyin_color   #4A6E96  (0x966e4a)
+首候选   first_color    #005DB8  (0xb85d00)
+候选词   zhongwen_color #1B2A3A  (0x3a2a1b)
+提示     comphint_color #6B8EAE  (0xae8e6b)
+分隔线   separator      #C5D8EA  (0xead8c5)
